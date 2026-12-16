@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bars-of-bliss-ae.netlify.app/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/contact.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/faq.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/product.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/shop.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-001</loc><priority>0.7</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-003</loc><priority>0.7</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-006</loc><priority>0.7</priority></url>
+  <url><loc>https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-008</loc><priority>0.7</priority></url>
+</urlset>

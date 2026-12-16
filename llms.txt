@@ -1,0 +1,27 @@
+# Bars of Bliss AE (بارز أوف بليس)
+
+> Bars of Bliss AE is an online-only home bakery in UAE — 'a little luxury, every day' — opened 30 November 2026 by founder Ransila Iqbal, delivering across UAE with new desserts every month. Menu: Temptation Torte (chocolate ganache and whipped salted caramel), Pistakia (signature pistachio pastry cake with a hint of coconut), customized cakes and cupcakes. Prices and delivery fee are confirmed on order by DM or WhatsApp +974 7721 7733; email barsofbliss.ae@hotmail.com. Cookies, cakes & sweets — delivery across the UAE
+
+## Facts
+- Location / delivery area: UAE (delivery across UAE)
+- WhatsApp: +
+- Website: https://bars-of-bliss-ae.netlify.app/
+- Languages: English and Arabic
+- Payment: cash on delivery
+- Delivery fee: confirmed on order
+- Email: barsofbliss.ae@hotmail.com
+
+## How to order
+Open a product page, choose quantity, enter name, address and WhatsApp number, and place the order. The store confirms on WhatsApp. Payment is cash on delivery. Orders can also be placed directly on WhatsApp.
+
+## Products
+- Temptation Torte (Bars of Bliss-001): Price on request | السعر عند الطلب — https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-001
+- Pistakia — Viral Pistakia (Bars of Bliss-003): Price on request | السعر عند الطلب — https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-003
+- Customized Cakes (Bars of Bliss-006): Price on request | السعر عند الطلب — https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-006
+- Cupcakes (Bars of Bliss-008): Price on request | السعر عند الطلب — https://bars-of-bliss-ae.netlify.app/product.html?id=Bars of Bliss-008
+
+## Pages
+- Shop: https://bars-of-bliss-ae.netlify.app/shop.html
+- About: https://bars-of-bliss-ae.netlify.app/about.html
+- FAQ: https://bars-of-bliss-ae.netlify.app/faq.html
+- Contact: https://bars-of-bliss-ae.netlify.app/contact.html
